@@ -1,0 +1,12 @@
+...
+WiFi: CONNECTED IP=192.168.31.252 RSSI=-25 dBm
+NTP: 2026-12-08 20:32:48
+>> EPD FULL refresh (boot)
+Weather: GET http://wttr.in/Shenzhen+Nanshan?format=j1&lang=zh
+Weather: HTTP 200, body len=26163
+Weather: OK temp=26.0 cond="雨"
+_Update_Full : 20301999
+   EPD_FULL_DONE 21029 ms (21.0 s)
+== setup complete ==
+refresh_bw : 17468000
+>> EPD PARTIAL clock 20:34 in 18062 ms (18.1 s)
